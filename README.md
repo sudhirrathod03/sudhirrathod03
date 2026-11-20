@@ -57,16 +57,24 @@ A scalable MERN stack application featuring AI-powered review summarization, sec
 *(Remember to replace the `#` with your actual links)*
 
 ---
+
 <div align="center">
   <h3>📊 GitHub Statistics</h3>
   <br>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=sudhirrathod03&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=86400&v=2" alt="languages graph" />
-  &nbsp;
-<img
-  src="https://streak-stats.demolab.com/?user=sudhirrathod03&theme=tokyonight&hide_border=true&timezone=Asia%2FKolkata"
-  alt="GitHub Streak"
-/>
+
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=sudhirrathod03&layout=compact&theme=tokyonight&hide_border=true"
+    alt="Top Languages"
+  />
+
+  <br><br>
+
+  <img
+    src="https://streak-stats.demolab.com/?user=sudhirrathod03&theme=tokyonight&hide_border=true&timezone=Asia%2FKolkata&date_format=M%20j%5B%2C%20Y%5D"
+    alt="GitHub Streak"
+  />
 </div>
+
 
 <div align="center">
   <br>
